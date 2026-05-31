@@ -1,0 +1,11 @@
+{
+  "PlayerMaxHealth": 150,
+  "PlayerMaxAmmo": 50,
+  "PlayerStartAmmo": 50,
+  "PlayerMoveSpeed": 6.0,
+  "PlayerDashSpeed": 18.0,
+  "EnemyMaxHealth": 30,
+  "EnemyDamage": 5.0,
+  "HealthRestoreAmount": 40,
+  "AmmoRestoreAmount": 20
+}
